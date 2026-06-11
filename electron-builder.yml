@@ -1,0 +1,30 @@
+appId: com.deepagent.app
+productName: Deep Agent
+copyright: Copyright © 2024
+directories:
+  output: release
+  buildResources: resources
+files:
+  - dist
+  - dist-electron
+  - resources
+extraResources:
+  - from: skills
+    to: skills
+mac:
+  category: public.app-category.developer-tools
+  target:
+    - dmg
+    - zip
+win:
+  target:
+    - nsis
+    - portable
+linux:
+  target:
+    - AppImage
+    - deb
+  category: Development
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
